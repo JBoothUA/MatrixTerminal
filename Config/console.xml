@@ -47,7 +47,7 @@
 		<search match_case="0" match_whole_word="0"/>
 		<runas use_credprov="1"/>
 		<close allow_closing_last_view="0" exit_on_closing_of_last_tab="1" confirm_closing_multiple_views="0" save_workspace_on_exit="0"/></behavior>
-	<hotkeys use_scroll_lock="1">
+	<hotkeys use_scroll_lock="0">
 		<hotkey ctrl="1" shift="0" alt="0" extended="0" code="83" command="settings"/>
 		<hotkey ctrl="0" shift="0" alt="0" extended="0" code="112" command="help"/>
 		<hotkey ctrl="0" shift="0" alt="1" extended="0" code="115" command="exit"/>
@@ -164,7 +164,7 @@
 		<hotkey ctrl="0" shift="0" alt="0" extended="0" code="0" command="externalcmd8"/>
 		<hotkey ctrl="0" shift="0" alt="0" extended="0" code="0" command="externalcmd9"/>
 		<hotkey ctrl="0" shift="0" alt="0" extended="0" code="0" command="externalcmd10"/>
-		<hotkey ctrl="1" shift="1" alt="0" extended="0" code="13" command="activate" win="0"/>
+		<hotkey ctrl="1" shift="1" alt="0" extended="1" code="13" command="activate" win="0"/>
 	</hotkeys>
 	<external_commands>
 		<external_command id="1" value="mspaint"/>
@@ -311,7 +311,7 @@
 		</colors>
 		</tab>
 		<tab title="Echo Road" icon="C:\Users\JB\Desktop\Matrix Tools, LLC\Matrix Terminal\Icons\ezmotion.ico" use_default_icon="0">
-			<console shell="C:\Program Files\PowerShell\7\powershell.exe" init_dir="C:\inetpub\wwwroot\Clients\EchoRoad" priority="2" run_as_user="0" user="" net_only="0" run_as_admin="1"/>
+			<console shell="C:\Program Files\PowerShell\7\powershell.exe" init_dir="C:\inetpub\wwwroot\Clients\EchoRoad\calendar-app" priority="2" run_as_user="0" user="" net_only="0" run_as_admin="1"/>
 			<cursor style="11" r="255" g="70" b="70"/>
 			<background type="1" r="0" g="0" b="0">
 				<image file="C:\Users\JB\Desktop\Matrix Tools, LLC\Matrix Terminal\Backgrounds\MatrixRain.gif" relative="0" extend="0" position="0">
